@@ -1,4 +1,4 @@
-fake-job-detection
+
 Fake Job Detection This project focuses on detecting fake job postings using machine learning techniques. It involves preprocessing job listing data, extracting features, training classifiers, and evaluating their performance.
 
 📁 Dataset The dataset used is fake_job_postings.csv, which contains real and fake job listings. Columns include title, location, company profile, description, requirements, and more.
